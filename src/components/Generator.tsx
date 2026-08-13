@@ -303,8 +303,7 @@ export default function Generator() {
 
           {/* Right Column - Links & Copyright */}
           <div className="flex flex-col md:items-end gap-3 mt-4 md:mt-0">
-            <a href="#" className="font-mono tracking-wider font-semibold text-sm text-white hover:text-[#ffde00] transition-colors">BRAND KIT</a>
-            <a href="#" className="font-mono tracking-wider font-semibold text-sm text-white hover:text-[#ffde00] transition-colors mb-2 md:mb-4">TERM & CONDITIONS</a>
+            <p className="font-mono tracking-wider font-semibold text-sm text-white/90">Built by <span className="text-[#ffde00]">Team Data Morphers</span></p>
             <p className="font-mono tracking-wider font-semibold text-sm text-[#ffde00]">© 2026 HH-GOA. ALL RIGHTS RESERVED.</p>
           </div>
 
